@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <Import Project="Directory.Build.user.props" Condition="Exists('Directory.Build.user.props')" />
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <PlatformTarget>x64</PlatformTarget>
+    <AssemblyName>Boxroom_FirstMod</AssemblyName>
+    <GamePath Condition="'$(GamePath)' == ''">$(BOXROOM_GAME_PATH)</GamePath>
+    <ModsPanelPath Condition="'$(ModsPanelPath)' == ''">$(GamePath)\Mods\ModsPanel.dll</ModsPanelPath>
+    <BaseOutputPath Condition="'$(StarterBuildRoot)' != ''">$(StarterBuildRoot)\bin\</BaseOutputPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Assembly-CSharp"><HintPath>$(GamePath)\BOXROOM_Data\Managed\Assembly-CSharp.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="MelonLoader"><HintPath>$(GamePath)\MelonLoader\net35\MelonLoader.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine"><HintPath>$(GamePath)\BOXROOM_Data\Managed\UnityEngine.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.CoreModule"><HintPath>$(GamePath)\BOXROOM_Data\Managed\UnityEngine.CoreModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="ModsPanel"><HintPath>$(ModsPanelPath)</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+  <Target Name="CheckLocalReferences" BeforeTargets="ResolveReferences">
+    <Error Condition="!Exists('$(GamePath)\BOXROOM_Data\Managed\Assembly-CSharp.dll')" Text="Set GamePath to your BOXROOM installation, containing BOXROOM_Data." />
+    <Error Condition="!Exists('$(GamePath)\MelonLoader\net35\MelonLoader.dll')" Text="Install compatible MelonLoader first, or adjust its reference path for your installation." />
+    <Error Condition="!Exists('$(ModsPanelPath)')" Text="Install ModsPanel or set ModsPanelPath to your SDK DLL." />
+  </Target>
+</Project>

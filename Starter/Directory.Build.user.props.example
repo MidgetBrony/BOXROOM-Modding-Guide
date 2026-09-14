@@ -1,0 +1,7 @@
+<Project>
+  <PropertyGroup>
+    <GamePath>C:\Games\BOXROOM</GamePath>
+    <!-- Optional: point to an SDK copy instead of the installed ModsPanel DLL. -->
+    <!-- <ModsPanelPath>C:\SDKs\ModsPanel.dll</ModsPanelPath> -->
+  </PropertyGroup>
+</Project>
