@@ -1,5 +1,7 @@
 # AGENTS.md
 
+> New to this? Start with the [plain-English version](Start-Here/AI-Help.md).
+
 These are repository instructions for AI coding agents. Humans can ignore this file. If you start your own mod from `Starter/`, copy this file to your new repository root if your agent supports it. In a standalone starter checkout, use the linked [public guide](https://github.com/MidgetBrony/BOXROOM-Modding-Guide), since the Markdown guides are not inside the Starter folder.
 
 ## Start here

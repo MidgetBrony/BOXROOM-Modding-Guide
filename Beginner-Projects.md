@@ -1,5 +1,7 @@
 # Pick your first BOXROOM mod
 
+> New to this? Start with the [plain-English version](Start-Here/Beginner-Projects.md).
+
 Choose one small project, make its first version work, and publish it under your name. These are learning ideas, not a claim that the features are absent from every existing mod. Check the community's current projects before advertising yours as new.
 
 Start with [Make your first mod](First-Mod.md). It includes a buildable project, a settings entry point and a saved text value. No project here requires a new custom media type or a custom 3D model.

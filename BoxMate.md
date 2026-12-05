@@ -1,5 +1,7 @@
 # BoxMate distribution and manifests
 
+> New to this? Start with the [plain-English version](Start-Here/BoxMate.md).
+
 BoxMate is the Windows and Linux/Steam Deck manager for BOXROOM mods and companion tools. It discovers packages through manifests, resolves required dependencies, downloads GitHub release assets, verifies SHA-256 and installs the files. This guide describes the inspected **BoxMate 1.4.4 source**, not a live verification of the public service.
 
 For newer builds, check the [BoxMate source and releases](https://github.com/MidgetBrony/BoxMate/releases) and the [current catalogue](https://github.com/MidgetBrony/BoxMate-Mods). The package's Experimental warning is separate from its release channel. Test the exact package and channel your players will use; a ZIP on disk is not proof the updater picked it up. When adding updater diagnostics, make the copied report actionable and omit personal paths, credentials and private URLs.

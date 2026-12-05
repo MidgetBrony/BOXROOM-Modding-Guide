@@ -1,5 +1,7 @@
 # ModsPanel
 
+> New to this? Start with the [plain-English version](Start-Here/ModsPanel.md).
+
 ModsPanel provides shared settings and temporary gameplay menus. Namespace and assembly name: `ModsPanel`. This reference covers the inspected 2.6.2 source.
 
 For newer APIs, check the installed assembly and the [ModsPanel releases](https://github.com/MidgetBrony/ModsPanel/releases). For example, [2.7.9](https://github.com/MidgetBrony/ModsPanel/releases/tag/v2.7.9) adds opt-in Enter submission for single-line menu text fields. If you use that feature, set the corresponding minimum dependency and test Enter, button click, Escape, controller focus and return to gameplay.

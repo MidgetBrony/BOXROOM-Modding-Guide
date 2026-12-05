@@ -1,5 +1,7 @@
 # Reverse-engineer BOXROOM for a mod
 
+> New to this? Start with the [plain-English version](Start-Here/Reverse-Engineering.md).
+
 This walkthrough uses a local installation you are authorized to inspect. It maps native game behavior so you can write your own MelonLoader plugin. It does not modify game binaries. Keep decompiler output, extracted Unity assets, game DLLs and real player saves outside your repository. Publish your own code, observations and self-made fixtures, not a game dump.
 
 ## 1. Identify the exact game build and runtime

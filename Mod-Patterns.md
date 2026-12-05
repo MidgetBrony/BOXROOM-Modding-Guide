@@ -1,5 +1,7 @@
 # Build a BOXROOM mod: patterns from real projects
 
+> New to this? Start with the [plain-English version](Start-Here/Mod-Patterns.md).
+
 Use [First Mod](First-Mod.md) for the build setup, then choose the smallest path that owns the behavior you need. [Mod Examples](Mod-Examples.md) lists projects by job; the links point to source, not interchangeable dependencies.
 
 | Goal | Start with | Avoid |

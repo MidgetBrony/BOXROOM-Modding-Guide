@@ -1,5 +1,7 @@
 # BOXROOM mod examples by task
 
+> New to this? Start with the [plain-English version](Start-Here/Mod-Examples.md).
+
 This source index covers the 29 entries in the [BoxMate catalogue](https://github.com/MidgetBrony/BoxMate-Mods/blob/1b8b469f71b81552614561ba38ff5cd7d34710a2/manifest.json) reviewed for this guide, plus shared infrastructure. File names are navigation hints, not stable API. These were source reviews, not fresh playtests of each project. Repository licensing, dependencies and experimental status vary; check each project's README and manifest before reusing code.
 
 ## Media, presentation and playback

@@ -1,5 +1,7 @@
 # Make your first BOXROOM mod
 
+> New to this? Start with the [plain-English version](Start-Here/First-Mod.md).
+
 Build a small mod that adds a **My First Mod** settings section. Type a message, save it, and press **Run project** to display it in BOXROOM. Then choose a project from [Pick your first mod](Beginner-Projects.md).
 
 You need basic C#: fields, methods, conditions and lists. You do not need to understand every game system before starting.

@@ -1,5 +1,7 @@
 # BR-MediaAPI
 
+> New to this? Start with the [plain-English version](Start-Here/MediaAPI.md).
+
 BR-MediaAPI connects a mod-owned media library to BOXROOM's shelf, hand, inspection, placement and source-box systems. Namespace: `BR_MediaAPI`. Reference: `BR_MediaAPI.dll`.
 
 ## New type or just a different model?

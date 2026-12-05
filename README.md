@@ -6,7 +6,11 @@ Browse the current guide here or use **Code → Download ZIP** to get the curren
 
 Audience: developers building MelonLoader mods for BOXROOM. The December 2026 workflow review checked the public catalogue, local mod source and the installed Windows Mono game. The SDK references below retain their individually dated baselines.
 
-## Read the guides
+## Never coded before?
+
+**[Start here: BOXROOM modding from zero](Start-Here/README.md).** Build an example, change one button, then pick your next project. Each beginner page links to the matching technical reference.
+
+## Read the technical guides
 
 - **New to modding? [Make your first mod](First-Mod.md), then [pick a beginner project](Beginner-Projects.md).**
 - [MediaAPI: custom media, libraries, cases and save identity](MediaAPI.md)

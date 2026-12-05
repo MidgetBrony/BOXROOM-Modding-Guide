@@ -1,5 +1,7 @@
 # Contributing
 
+> New to this? Start with the [plain-English version](Start-Here/Contributing.md).
+
 Help another person get their first BOXROOM mod working. Useful contributions include correcting a method name, explaining a confusing setup step, documenting an error you resolved, or adding a small beginner recipe.
 
 ## Report a problem
