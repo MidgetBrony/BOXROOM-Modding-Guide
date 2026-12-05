@@ -18,4 +18,6 @@ Build the unchanged starter using the first-mod guide. Do not commit local game 
 
 ## Source references
 
+For a new native hook, include the installed version and exact declaring type/signature, what you verified with decompilation, and what you actually observed in a disposable test room. Use [the inspection workflow](Reverse-Engineering.md). Add reviewed public projects to the [example index](Mod-Examples.md), not private checkout paths.
+
 Contribute explanations, small integration examples and source locations. Do not upload exported game implementations, game assemblies, artwork or other assets to this documentation repository.

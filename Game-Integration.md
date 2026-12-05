@@ -2,6 +2,8 @@
 
 This page describes the AssetRipper export identified as `AssetRipper_export_20260801_141059`, inspected on 14 September 2026. Native behavior is specific to this export; confirm signatures against the installed game when building a mod. SDK behavior is identified separately.
 
+For a current installation, start with [Reverse-engineer BOXROOM](Reverse-Engineering.md), then use this snapshot as a map rather than as a signature reference. For example, the early export lists two named native media types; [Boxroom-TV 4](https://github.com/MidgetBrony/Boxroom-TV) extends the later native Video pipeline. Always check your installed enum and router before assigning a type.
+
 All source paths below are relative to `Assets/Scripts/Assembly-CSharp`. Some game classes are in the global namespace: do not infer a `SteamShelf` namespace from their purpose.
 
 ## Where to begin

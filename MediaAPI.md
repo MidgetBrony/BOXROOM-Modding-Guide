@@ -2,6 +2,10 @@
 
 BR-MediaAPI connects a mod-owned media library to BOXROOM's shelf, hand, inspection, placement and source-box systems. Namespace: `BR_MediaAPI`. Reference: `BR_MediaAPI.dll`.
 
+## New type or just a different model?
+
+Use a new `MediaTypeDefinition` for a separate library and persistent media identity. For existing items, BR-MediaAPI 1.1.x provides `MediaApi.RegisterVisualOverride` with a `MediaVisualOverrideDefinition`: a stable key, optional priority, `Matches`, and a `CreateVisual` factory. The context distinguishes `Shelf`, `Loose`, `Held`, and `Inspect`, and gives the native target and anchor bounds. Unregister by your key when unloading. Verify the actual version you depend on and test all four contexts, leaving the native presentation alone where you do not match. See [the 1.1.25 definition](https://github.com/MidgetBrony/BR-MediaAPI/blob/v1.1.25/MediaVisualOverrideDefinition.cs). The rest of this reference retains the original SDK baseline unless otherwise noted.
+
 ## Registration and identity
 
 Register a complete definition once from `OnInitializeMelon`. Configure shared case prefabs before registration. Registration is not idempotent: calling it again with the same numeric ID, key or placeable ID throws.

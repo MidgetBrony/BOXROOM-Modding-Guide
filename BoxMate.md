@@ -2,6 +2,8 @@
 
 BoxMate is the Windows and Linux/Steam Deck manager for BOXROOM mods and companion tools. It discovers packages through manifests, resolves required dependencies, downloads GitHub release assets, verifies SHA-256 and installs the files. This guide describes the inspected **BoxMate 1.4.4 source**, not a live verification of the public service.
 
+For newer builds, check the [BoxMate source and releases](https://github.com/MidgetBrony/BoxMate/releases) and the [current catalogue](https://github.com/MidgetBrony/BoxMate-Mods). The package's Experimental warning is separate from its release channel. Test the exact package and channel your players will use; a ZIP on disk is not proof the updater picked it up. When adding updater diagnostics, make the copied report actionable and omit personal paths, credentials and private URLs.
+
 ## The three manifest types
 
 | `type` | Purpose | Install location |
@@ -41,7 +43,7 @@ Save this as your repository's `manifest.json`. Replace the example identity and
       "required": true
     },
     {
-      "manifest": "https://raw.githubusercontent.com/MidgetBrony/BR-MediaAPI/refs/heads/master/manifest.json",
+      "manifest": "https://raw.githubusercontent.com/MidgetBrony/BR-MediaAPI/refs/heads/main/manifest.json",
       "minimumVersion": "1.0.2",
       "required": true
     }
@@ -54,7 +56,7 @@ Save this as your repository's `manifest.json`. Replace the example identity and
 }
 ```
 
-Dependency URLs must point to published manifests. The SDK URLs above follow the local manifests' source convention; confirm they resolve when publishing your package. For a ModsPanel-only mod, omit the MediaAPI dependency. Declare your directly required SDKs even when another dependency currently brings them in transitively.
+Dependency URLs must point to published manifests. The SDK URLs above were checked against their public default branches. Check your own dependency URLs and minimum versions before publishing. For a ModsPanel-only mod, omit the MediaAPI dependency. Declare your directly required SDKs even when another dependency currently brings them in transitively.
 
 ## Top-level fields
 
