@@ -2,6 +2,8 @@
 
 ModsPanel provides shared settings and temporary gameplay menus. Namespace and assembly name: `ModsPanel`. This reference covers the inspected 2.6.2 source.
 
+For newer APIs, check the installed assembly and the [ModsPanel releases](https://github.com/MidgetBrony/ModsPanel/releases). For example, [2.7.9](https://github.com/MidgetBrony/ModsPanel/releases/tag/v2.7.9) adds opt-in Enter submission for single-line menu text fields. If you use that feature, set the corresponding minimum dependency and test Enter, button click, Escape, controller focus and return to gameplay.
+
 ## Settings versus gameplay menus
 
 Use `ModsPanelApi` for values the player changes in the game's Mods → Mod Settings screen. Use `ModsUi` for contextual interactions such as choosing a room, controlling playback or editing a selected object. Your mod owns the values and persistence; the settings API does not save arbitrary values for you.

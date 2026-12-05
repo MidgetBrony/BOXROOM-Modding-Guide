@@ -2,9 +2,9 @@
 
 Community documentation for building BOXROOM mods, using Rusty's public SDKs, and distributing releases through BoxMate. Independently maintained; native game behavior is documented from the source snapshot identified below.
 
-**[Download the complete guide and starter](https://github.com/MidgetBrony/BOXROOM-Modding-Guide/releases/latest)** or browse the guides here on GitHub. This repository contains documentation and starter source, not the SDK binaries or exported game assets.
+Browse the current guide here or use **Code → Download ZIP** to get the current starter with it. [Tagged downloads](https://github.com/MidgetBrony/BOXROOM-Modding-Guide/releases/latest) are snapshots and may lag the GitHub guide. This repository contains documentation and starter source, not the SDK binaries or exported game assets.
 
-Source review: 14 September 2026. Audience: developers building MelonLoader mods for BOXROOM.
+Audience: developers building MelonLoader mods for BOXROOM. The December 2026 workflow review checked the public catalogue, local mod source and the installed Windows Mono game. The SDK references below retain their individually dated baselines.
 
 ## Read the guides
 
@@ -12,7 +12,10 @@ Source review: 14 September 2026. Audience: developers building MelonLoader mods
 - [MediaAPI: custom media, libraries, cases and save identity](MediaAPI.md)
 - [ModsPanel: settings and gameplay menus](ModsPanel.md)
 - [BoxMate: manifests, dependencies, packaging and updates](BoxMate.md)
-- [Game source: media, placement, saves, interactions and menus](Game-Integration.md)
+- [Pick an implementation pattern](Mod-Patterns.md) and [find a real project to learn from](Mod-Examples.md).
+- [Reverse-engineer your local BOXROOM install](Reverse-Engineering.md) with ILSpy and a worked wall placement example.
+- [Historical native reference: media, placement, saves, interactions and menus](Game-Integration.md)
+- **Working with a coding agent?** Copy the optional [AGENTS.md](AGENTS.md) into your own mod repository root.
 
 ## Choose the right entry point
 
@@ -73,7 +76,9 @@ A successful build checks compatibility with referenced types. It does not estab
 
 Corrections and first-mod experiences are welcome. See [Contributing](CONTRIBUTING.md) for what to include.
 
-This guide was checked against clean local SDK source trees:
+The December workflow check used BOXROOM 1.3.1 (Windows x64 Mono, Unity 6000.3.11f1), MelonLoader 0.7.3 and ILSpy CLI 11.2.0.10050. The unchanged starter built with zero warnings/errors against the installed references using .NET SDK 10.0.400. No game launch or SDK deployment was needed. See the [examples index](Mod-Examples.md) for audit scope.
+
+The original API references remain based on these inspected source revisions:
 
 | Repository | Source version | Commit |
 | --- | --- | --- |

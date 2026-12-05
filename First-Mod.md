@@ -34,7 +34,7 @@ The included [Starter project](Starter/FirstMod.csproj) contains:
 | `Directory.Build.user.props.example` | Example private game-path configuration. |
 | `.gitignore` | Excludes local paths and build output from source control. |
 
-Copy the complete Starter folder somewhere you want to work. Keep an unchanged copy if you want to try several projects.
+Copy the complete Starter folder somewhere you want to work. Keep an unchanged copy if you want to try several projects. If you're working with an AI coding agent, optionally copy [AGENTS.md](AGENTS.md) to the root of the copied project (beside `FirstMod.csproj`). It tells the agent how to verify game references, protect saves, and avoid deploying without your approval.
 
 ## 2. Point it at your game
 
@@ -87,6 +87,10 @@ Before distributing your own variation, change the assembly name, author, mod na
 Open [the beginner project list](Beginner-Projects.md). Each recipe names its starting method, describes the first version, gives implementation steps, and lists checks before release. Some are direct method replacements; others introduce a new data structure or lifecycle hook as the learning exercise.
 
 Keep the first version small. A random picker is useful before it has artwork, filters or launching. A notes mod is useful before it supports a different note in every room.
+
+## Beyond settings
+
+Use [Mod Patterns](Mod-Patterns.md) and the [source index](Mod-Examples.md) to choose between content, media, interaction patches and companion tools. If you need to understand a native method or prefab, use [Reverse Engineering](Reverse-Engineering.md) before patching it.
 
 ## Ready for a release?
 
