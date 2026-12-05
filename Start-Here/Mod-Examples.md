@@ -11,3 +11,7 @@ Don't start by copying an entire mod. Pick one thing you recognize in the game, 
 | Makes a separate app that prepares models | **Standee Studio** in the companion tools section |
 
 The [source index](../Mod-Examples.md) has all 29 reviewed BoxMate entries. It gives file names you can look for. You don't need to read all 29 to make a mod. Check the project's license before taking its code or art, and remember that an example on GitHub isn't proof it'll work on your game version.
+
+## Do a two-minute source hunt
+
+Start with **Wall Calendar**. From the [source index](../Mod-Examples.md), open the project and read its README first. Then look for `Core.cs` in the file list. You don't have to understand the whole file. Find a word you recognize from the README. That's enough for a first visit.

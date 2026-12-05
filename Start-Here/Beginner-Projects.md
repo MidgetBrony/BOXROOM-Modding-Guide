@@ -15,3 +15,10 @@
 Start with **Room Notes** if you're new to code. Copy your working starter folder before trying bigger changes. Change one thing, build, and try it. If the result isn't what you expected, undo that one change and figure out why.
 
 [Full project list and testing notes](../Beginner-Projects.md)
+
+## Make your first choice in two minutes
+
+1. Write “When I click ___, I want ___ to happen” in Notepad.
+2. Fill in one button and one result. For example: “When I click Save, I want the note I just typed to be there tomorrow.”
+3. Before you touch code, write down how you'll check it: “Type a note, click Save, quit, open BOXROOM again.”
+4. If your idea needs five buttons, cut it back to one. If you'd like a completely worked example first, do the [click-counter lesson](Click-Counter.md).

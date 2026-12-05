@@ -12,3 +12,5 @@ Sometimes you want to know: “What tells a poster to turn toward the wall?” R
 The full guide shows how to check which version you inspected, follow who calls an action, and decide whether a mod needs to change that behavior. Keep the game's code, files and artwork local. Share your notes and your own code, not the game's files.
 
 [Full walkthrough, including command-line steps](../Reverse-Engineering.md)
+
+> **Stop point:** If opening ILSpy is the first time you've looked inside any program, finding those names is a complete first exercise. You don't need to change the game, run commands, or learn Unity today.

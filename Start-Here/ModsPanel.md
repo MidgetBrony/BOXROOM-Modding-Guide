@@ -11,3 +11,13 @@ In the [first mod](First-Mod.md), look for `AddButton` and `RunProject` in `Core
 **Try it:** Type a message, click **Run project**, and then use **Save text**. Close the game and check that it remembers. If you make a menu later, also try closing it with Escape and returning to normal game controls. Try a controller if you say it's supported.
 
 [Exact controls and menu methods](../ModsPanel.md)
+
+## Picture the screen before writing code
+
+```text
+My First Mod
+  Message / note     [I made this!   ]
+  [Save text]        [Run project]
+```
+
+The box lets the player type. The first button writes that text to a file. The second button only shows it. Try typing something new and clicking **Run project** but *not* **Save text**, then reopen the game. Which message do you expect to be there? If you chose the last one you saved, you've understood one of the most common mistakes with settings.

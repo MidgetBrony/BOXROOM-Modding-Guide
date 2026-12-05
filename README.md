@@ -8,7 +8,7 @@ Audience: developers building MelonLoader mods for BOXROOM. The December 2026 wo
 
 ## Never coded before?
 
-**[Start here: BOXROOM modding from zero](Start-Here/README.md).** Build an example, change one button, then pick your next project. Each beginner page links to the matching technical reference.
+**[Start here: BOXROOM modding from zero](Start-Here/README.md).** Start with File Explorer, build a ready-made mod, change one button, and make it count clicks. Each lesson shows what to click, what you should see, and how to undo it. The full technical references are still here when you need them.
 
 ## Read the technical guides
 

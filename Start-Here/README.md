@@ -1,17 +1,24 @@
-# Start here: BOXROOM modding from zero
+# BOXROOM modding: the absolute beginner's handbook
 
-Never written a line of code? Start here. You don't need Git, Unity, an AI assistant or a programming course to try the first lesson.
+Never opened a code editor? Good. We'll begin with File Explorer. You don't need to know Git, Unity or C#, and you don't need an AI assistant or a GitHub account. The hands-on chapters use Windows and your own copy of BOXROOM. No publishing, no touching your favorite rooms.
 
-A **mod** adds or changes something in the game. Your first one will add a button that shows a message. You'll build the supplied example, try the button, then change one word of C# and see the difference. Nothing gets published.
+## Follow the chapters in order
 
-1. [Make your first mod](First-Mod.md) (Windows): open the folder, run the build command and make one small edit.
-2. [Pick your next project](Beginner-Projects.md): choose one small idea, not a whole new system.
-3. [Choose how to make it](Mod-Patterns.md): learn when you need a mod, a model, or just a setting.
+| Chapter | Stop when you can… |
+| --- | --- |
+| [0. Find your way around](Before-You-Start.md) | Find your game folder and tell it apart from the folder where you'll work. No tools to install. |
+| [1. Make the game show a message](First-Mod.md) | Build the ready-made starter and click your first button in BOXROOM. No code to write. |
+| [2. Change one button](One-Line-of-Code.md) | Read one real C# line and change the words on the button. |
+| [3. Make a button count clicks](Click-Counter.md) | Change what a button actually does and predict what a restart will do. |
+
+Do one chapter at a time. Each tells you what you should see, what to do if you don't see it, and how to undo the change. On a phone? You can read now and try the steps later on the PC with the game installed.
 
 ## Look up one topic at a time
 
 | If you want to… | Start here | When you need exact details |
 | --- | --- | --- |
+| Pick a project that won't eat your weekend | [Choose a small project](Beginner-Projects.md) | [Full project recipes](../Beginner-Projects.md) |
+| Decide how to start an idea | [Choose a kind of mod](Mod-Patterns.md) | [Implementation patterns](../Mod-Patterns.md) |
 | Put a button or setting in the game | [Menus and settings](ModsPanel.md) | [ModsPanel reference](../ModsPanel.md) |
 | Add books, tapes, or new physical media | [Media and cases](MediaAPI.md) | [MediaAPI reference](../MediaAPI.md) |
 | Understand what the game already does | [How BOXROOM works](Game-Integration.md) | [Game integration reference](../Game-Integration.md) |
@@ -20,5 +27,3 @@ A **mod** adds or changes something in the game. Your first one will add a butto
 | Let other people install your mod | [Pack it for BoxMate](BoxMate.md) | [BoxMate reference](../BoxMate.md) |
 | Get help from a coding assistant | [Use AI without losing control](AI-Help.md) | [Copyable AGENTS.md](../AGENTS.md) |
 | Report a problem or fix the guide | [Ask for help and contribute](Contributing.md) | [Contributor guide](../CONTRIBUTING.md) |
-
-On a phone? You can read any of the pages now. You'll need the PC with BOXROOM installed to do the first build.

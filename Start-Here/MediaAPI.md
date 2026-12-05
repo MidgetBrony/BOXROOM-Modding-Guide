@@ -11,3 +11,9 @@ An **ID** is a name or number used by code to identify something even when the t
 Start by learning with one item and an existing case. Check it on a shelf, in your hand and in the inspect screen. Quit and load the room again. If it builds but can't be picked up, it isn't finished.
 
 [Exact library, case and ID rules](../MediaAPI.md)
+
+## Try it with two imaginary books
+
+Write “Book 1: Red cover” and “Book 2: Blue cover” on paper. Now imagine repainting Book 1 blue. Do you have a new book, or the same book with a blue cover? It is the same book. BOXROOM should keep “Book 1” on the shelf even if both covers are now blue. That's why the [technical guide](../MediaAPI.md) splits the item from the picture.
+
+You don't have to write a new library to learn this. Look at one stock game in BOXROOM, inspect it, and note what stays the same when you put it down. Make any experiments in a room you can afford to lose.

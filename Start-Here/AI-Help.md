@@ -11,3 +11,7 @@ You can do the first lesson without AI. If you do use a coding assistant, give i
 Ask the assistant to show the old and new line. If it says the build passed, that means the code compiled, not that it tested the button in the game. Don't send it account keys, real saves, or files from the game when a short error message will do.
 
 [The copyable project instructions](../AGENTS.md)
+
+## If it changes too much
+
+Stop before copying anything into the game. Ask: “Which files did you change? Show me only the line that changes the label.” Compare its answer to the [before and after lines](One-Line-of-Code.md). If you're not sure what a change does, keep the working copy and try the edit in a separate folder.

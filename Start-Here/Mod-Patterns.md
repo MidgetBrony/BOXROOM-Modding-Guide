@@ -14,3 +14,7 @@ Start with “I want the player to be able to…” Complete that sentence befor
 Keep experiments in a room you can afford to lose. Test both what you changed and what should still work. For a shelf feature, that might mean “place one item, remove it, place it again, save, and reopen.” For deletion, never start with an entire library. A library entry, a placed object and the original file are separate things.
 
 [Full patterns for media, artwork, saves, room changes and testing](../Mod-Patterns.md)
+
+## Work through one idea
+
+“I want a crooked poster” could mean a new image with a crooked border, or a normal poster the player can turn. The first is artwork; the second changes how placement works. Try one poster using the normal placement tool first. Write down the exact thing it can't do. Once you have that sentence, you know which row above to start with.
